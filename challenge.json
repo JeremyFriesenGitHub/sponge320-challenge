@@ -1,0 +1,510 @@
+{
+ "version": "Sponge-320 v1.0",
+ "reference_code_sha256": "25de1b5bb38628936fd6719734a8417cc82f62601bf26ceb9f8986512d79bae6",
+ "tiers": [
+  3,
+  4,
+  6,
+  8,
+  12,
+  16
+ ],
+ "tracks": {
+  "K": "key recovery; initialization uses P_R, data processing and finalization keep 32 rounds",
+  "F": "forgery; finalization uses P_R, initialization and data processing keep 32 rounds",
+  "P": "keyless; find w0, w1, w2 so that P_R(w0, w1, w2, C3, C4) ends with w0 = 0"
+ },
+ "cico": {
+  "C3": "cd6ad9e1c18d8ef9",
+  "C4": "e05adc59405cfb76",
+  "derivation": "first 16 bytes of SHA-256('Sponge-320 v1.0 CICO'), big-endian"
+ },
+ "seed_commitment": "d4db9fb0fdff999563688b6629775145a5b41b56a6124b19f514b2cb4c397292",
+ "commitment_formula": "SHA-256('Sponge-320 v1.0 challenge' || track letter || one byte R || salt || key)",
+ "commitments": {
+  "K3": "e8c15300c8efc33625d865e8acd55851022a57097d2bc3db6fc300714208b33a",
+  "K4": "f40e79d0e97fc7812d9af0b35b00ab5008578d575385aaedca7f9a650ea31542",
+  "K6": "298d33018446983c39ffa76ece402de599f2f11d9e5ace21b8ff7068abcc92cf",
+  "K8": "1c7f4a5a0ac8b3c8e1806414dd926df5a17414572567e8a7a189135da7aa0379",
+  "K12": "f5202299676375e399f09199a89525001050174720d95548f3c5e75b4d3de66b",
+  "K16": "0594449d4916a4290057c324579b83046862951349e195927e3b0d8acc576b7e",
+  "F3": "5026631d490f9b3c2cfd378ccfc832a2d9d5a8dbbd55113b4d0e54506607dff4",
+  "F4": "eb840ac00edf1f9945c590cd9d7409762565f8d3c1dbd69542aad8288c9b0057",
+  "F6": "54fe92811a5e01183906fdeb6beeb6cc8507280a27ba73debebe6680262f0b5e",
+  "F8": "bf28ca9e3f1d550e7658a19317bf49ce9226360260d8f8488b30a702a45f9f8f",
+  "F12": "e3e8175a17c71c9fa235b02c9b1d0984f0df76ea529ce2341b1a24401b3412c1",
+  "F16": "39d4feaa2da78488b07f92d2cd93084564f3410ed38fc7eaaabfbb09eb8334e9"
+ },
+ "datasets": [
+  {
+   "file": "data/K_R03_structured.bin",
+   "track": "K",
+   "rounds": 3,
+   "records": 65536,
+   "record_bytes": 24,
+   "sha256": "4e551e2c8ca49d112e1a0c9565812a9a849d204a937efd5f208bed61005b82ae",
+   "layout": "ciphertext (8 bytes) then tag (16 bytes); header empty; plaintext 8 zero bytes; record i used nonce = nonce_prefix || i as 2 big-endian bytes",
+   "nonce_prefix": "3b2066c68aaefbfeae3151262625"
+  },
+  {
+   "file": "data/K_R03_random.bin",
+   "track": "K",
+   "rounds": 3,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "13bd6bc6cbddcd72e80c37e96368a72d947c08bcbf9a8aa3bed26258fac450ff",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  },
+  {
+   "file": "data/K_R04_structured.bin",
+   "track": "K",
+   "rounds": 4,
+   "records": 65536,
+   "record_bytes": 24,
+   "sha256": "d0b4efaa3f7a805631d4eb626f6ba628d9888cd13e919965f6ee100732e8f5a9",
+   "layout": "ciphertext (8 bytes) then tag (16 bytes); header empty; plaintext 8 zero bytes; record i used nonce = nonce_prefix || i as 2 big-endian bytes",
+   "nonce_prefix": "740d690d92ea8214915084c762f8"
+  },
+  {
+   "file": "data/K_R04_random.bin",
+   "track": "K",
+   "rounds": 4,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "fe6509cbcd847f0ce631769f84a9e699304ee71f16d05c7e54934dba0f42e526",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  },
+  {
+   "file": "data/K_R06_structured.bin",
+   "track": "K",
+   "rounds": 6,
+   "records": 65536,
+   "record_bytes": 24,
+   "sha256": "a108bf2331f5c401f3648db63e4d8c822daa633d9fd0ca8a157ae023318824e4",
+   "layout": "ciphertext (8 bytes) then tag (16 bytes); header empty; plaintext 8 zero bytes; record i used nonce = nonce_prefix || i as 2 big-endian bytes",
+   "nonce_prefix": "af856c7c4e93b71ee7101cab1a47"
+  },
+  {
+   "file": "data/K_R06_random.bin",
+   "track": "K",
+   "rounds": 6,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "fdb81687387c22727036f30e9adedfb858c45ac0b73ecc1eff79660d589c4778",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  },
+  {
+   "file": "data/K_R08_structured.bin",
+   "track": "K",
+   "rounds": 8,
+   "records": 65536,
+   "record_bytes": 24,
+   "sha256": "0ecbb23d7bc5f508d42cde23104d5eb4397b57cfea3ecc2687f3fb255085860c",
+   "layout": "ciphertext (8 bytes) then tag (16 bytes); header empty; plaintext 8 zero bytes; record i used nonce = nonce_prefix || i as 2 big-endian bytes",
+   "nonce_prefix": "751bfceb35d05e611502154c5bc6"
+  },
+  {
+   "file": "data/K_R08_random.bin",
+   "track": "K",
+   "rounds": 8,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "59ee00b433a42d970e168f95a42cf7cec856ad4b23ef3b92dcf7b2840fcdff31",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  },
+  {
+   "file": "data/K_R12_structured.bin",
+   "track": "K",
+   "rounds": 12,
+   "records": 65536,
+   "record_bytes": 24,
+   "sha256": "1870faf5cdaaf51a22614cd8ee2de7dbcdcb27fb5768647a1aa64560a8a10c41",
+   "layout": "ciphertext (8 bytes) then tag (16 bytes); header empty; plaintext 8 zero bytes; record i used nonce = nonce_prefix || i as 2 big-endian bytes",
+   "nonce_prefix": "cb47366d93221222f43ae80608d3"
+  },
+  {
+   "file": "data/K_R12_random.bin",
+   "track": "K",
+   "rounds": 12,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "0bfd4f8115c6b2aaf18fa4a506bf97ef367c05aaff06ecaef5210098d41c7f14",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  },
+  {
+   "file": "data/K_R16_structured.bin",
+   "track": "K",
+   "rounds": 16,
+   "records": 65536,
+   "record_bytes": 24,
+   "sha256": "7756e96f8ed91caac151a6c9a452e7020857c717bbe33df514bca1645cfa8467",
+   "layout": "ciphertext (8 bytes) then tag (16 bytes); header empty; plaintext 8 zero bytes; record i used nonce = nonce_prefix || i as 2 big-endian bytes",
+   "nonce_prefix": "5ca9363ae56e61b26fdc1f05d08e"
+  },
+  {
+   "file": "data/K_R16_random.bin",
+   "track": "K",
+   "rounds": 16,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "3de6cd2f4c1dc339e4aa264695d0eedafb93cbd4b3e9e433dcd1070e646e767d",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  },
+  {
+   "file": "data/F_R03_random.bin",
+   "track": "F",
+   "rounds": 3,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "49a1e846f36da03ab6eee47a45696d6d167fd17679c54d15f292ad267f66c3da",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  },
+  {
+   "file": "data/F_R04_random.bin",
+   "track": "F",
+   "rounds": 4,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "0d13168366d9d32e94d6f0077132cb9ad51acecb1c876118728a3add1fdb9de7",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  },
+  {
+   "file": "data/F_R06_random.bin",
+   "track": "F",
+   "rounds": 6,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "a5ad335af507fad61a34a32a957346f7bcf20e4ee45564137a3d6a0c3bb1b51a",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  },
+  {
+   "file": "data/F_R08_random.bin",
+   "track": "F",
+   "rounds": 8,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "56db087c8b0bd8973075cf26056f18758fa2e01654b24f7381564dfe9dc9c1e3",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  },
+  {
+   "file": "data/F_R12_random.bin",
+   "track": "F",
+   "rounds": 12,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "a879f87346c08030b643af693c27ab59b55985af0c7baad6b5e05ae2d9c933f5",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  },
+  {
+   "file": "data/F_R16_random.bin",
+   "track": "F",
+   "rounds": 16,
+   "records": 4096,
+   "record_bytes": 64,
+   "sha256": "a81218517b743f0b6fb2944c008e04322fb784d47411be729b01284615ea361f",
+   "layout": "nonce (16 bytes), plaintext (16), ciphertext (16), tag (16); header empty"
+  }
+ ],
+ "test_vectors": [
+  {
+   "track": "K",
+   "rounds": 3,
+   "variant": [
+    3,
+    32,
+    32
+   ],
+   "iv": "8040030000000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "2a0df365eeca39d7",
+   "tag": "729fa0ae905952141a65c484f22606b8"
+  },
+  {
+   "track": "K",
+   "rounds": 4,
+   "variant": [
+    4,
+    32,
+    32
+   ],
+   "iv": "8040040000000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "c8053d3da9baa87a",
+   "tag": "aa3c9f0b394e79d71ba9cf1b1cb7191c"
+  },
+  {
+   "track": "K",
+   "rounds": 6,
+   "variant": [
+    6,
+    32,
+    32
+   ],
+   "iv": "8040060000000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "11ce8fb512c0e46c",
+   "tag": "32878268c4029bf0fa89c48fa1bc9a47"
+  },
+  {
+   "track": "K",
+   "rounds": 8,
+   "variant": [
+    8,
+    32,
+    32
+   ],
+   "iv": "8040080000000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "c266784d392bafa9",
+   "tag": "c5abdc42446e809286cf8ee21fee7155"
+  },
+  {
+   "track": "K",
+   "rounds": 12,
+   "variant": [
+    12,
+    32,
+    32
+   ],
+   "iv": "80400c0000000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "a5ad08debdfa08a1",
+   "tag": "d1b313548c12cddd71de50c7626ae5b3"
+  },
+  {
+   "track": "K",
+   "rounds": 16,
+   "variant": [
+    16,
+    32,
+    32
+   ],
+   "iv": "8040100000000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "1a487d043c7a0012",
+   "tag": "8604a2a34595b33b95e15014145599ed"
+  },
+  {
+   "track": "F",
+   "rounds": 3,
+   "variant": [
+    32,
+    32,
+    3
+   ],
+   "iv": "804020001d000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "aefe2615916cb4e8",
+   "tag": "5f02fb33cf72cb88355fcf9b79fc3e02"
+  },
+  {
+   "track": "F",
+   "rounds": 4,
+   "variant": [
+    32,
+    32,
+    4
+   ],
+   "iv": "804020001c000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "fd10f4b6b4bc7650",
+   "tag": "eb13baed4eabed60aa36ffe429ca0074"
+  },
+  {
+   "track": "F",
+   "rounds": 6,
+   "variant": [
+    32,
+    32,
+    6
+   ],
+   "iv": "804020001a000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "ecb5c78cea7aa326",
+   "tag": "d39040a41a30351e34b6b6dd777050c1"
+  },
+  {
+   "track": "F",
+   "rounds": 8,
+   "variant": [
+    32,
+    32,
+    8
+   ],
+   "iv": "8040200018000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "9944d13468b0651e",
+   "tag": "c23460855098c9aec7178a89fd658dc9"
+  },
+  {
+   "track": "F",
+   "rounds": 12,
+   "variant": [
+    32,
+    32,
+    12
+   ],
+   "iv": "8040200014000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "62a9b7b8488ccc9d",
+   "tag": "e55c22dd48cbbee6ea25a3e4bf3ece6d"
+  },
+  {
+   "track": "F",
+   "rounds": 16,
+   "variant": [
+    32,
+    32,
+    16
+   ],
+   "iv": "8040200010000000",
+   "key": "000102030405060708090a0b0c0d0e0f",
+   "nonce": "101112131415161718191a1b1c1d1e1f",
+   "header": "",
+   "plaintext": "0000000000000000",
+   "ciphertext": "86624aa091ee45e3",
+   "tag": "e4c2712c6494094130df763c7a6bc3e9"
+  },
+  {
+   "track": "P",
+   "rounds": 3,
+   "input": [
+    "0000000000000000",
+    "0000000000000001",
+    "0000000000000002",
+    "0000000000000003",
+    "0000000000000004"
+   ],
+   "output": [
+    "1eccdc8e685da830",
+    "80cfb333de500cf5",
+    "bbba9c23e8ddb2da",
+    "3b45befb86389ec8",
+    "98d3fcaff45586ea"
+   ]
+  },
+  {
+   "track": "P",
+   "rounds": 4,
+   "input": [
+    "0000000000000000",
+    "0000000000000001",
+    "0000000000000002",
+    "0000000000000003",
+    "0000000000000004"
+   ],
+   "output": [
+    "9ed37cec10d4bf98",
+    "c75cd24bff739e94",
+    "52d7fb254feac0cd",
+    "1835b86e2e61ca02",
+    "b3ae5ba5afc67cee"
+   ]
+  },
+  {
+   "track": "P",
+   "rounds": 6,
+   "input": [
+    "0000000000000000",
+    "0000000000000001",
+    "0000000000000002",
+    "0000000000000003",
+    "0000000000000004"
+   ],
+   "output": [
+    "389e1f6e6df57c2c",
+    "99c9eaac361c10fb",
+    "ca48a5bc2b017228",
+    "419aad995fe7f110",
+    "729eb779dfd1a807"
+   ]
+  },
+  {
+   "track": "P",
+   "rounds": 8,
+   "input": [
+    "0000000000000000",
+    "0000000000000001",
+    "0000000000000002",
+    "0000000000000003",
+    "0000000000000004"
+   ],
+   "output": [
+    "d1ccd481d6a015b9",
+    "d85324d99c862c57",
+    "a09ffc9a728a6395",
+    "cd144d9fc3478323",
+    "bf457576aa316bd1"
+   ]
+  },
+  {
+   "track": "P",
+   "rounds": 12,
+   "input": [
+    "0000000000000000",
+    "0000000000000001",
+    "0000000000000002",
+    "0000000000000003",
+    "0000000000000004"
+   ],
+   "output": [
+    "bb8a588b013fbbf7",
+    "e09e2526093c5369",
+    "cd57007ccb50afa3",
+    "9cccbf7bca0bdbfe",
+    "23760e135b843186"
+   ]
+  },
+  {
+   "track": "P",
+   "rounds": 16,
+   "input": [
+    "0000000000000000",
+    "0000000000000001",
+    "0000000000000002",
+    "0000000000000003",
+    "0000000000000004"
+   ],
+   "output": [
+    "c1fcd75ae2c2c2c4",
+    "b01a1cb400c9d0c4",
+    "a18ddab91589678e",
+    "4ab5fd08dc92b859",
+    "bff472f9ba5aae54"
+   ]
+  }
+ ]
+}
