@@ -188,7 +188,7 @@ The analysis covers single differential routes and single linear routes, nothing
 - The 4- and 5-round differential and 3- and 4-round linear searches stop at lower bounds, not at the lightest routes. Exact values could prove that fewer rounds suffice.
 - Every call to P uses 32 rounds. Ascon uses fewer rounds while absorbing data; that saving was not analysed here.
 - The C code has no tables and no branches on secret data, compares tags in constant time, and wipes its output when a tag is wrong. The Python reference is not constant-time.
-- The reduced-round challenge is built but not yet public.
+- The reduced-round challenge opened on 27 December 2026 and runs to 31 December 2027.
 
 ## Test vectors
 

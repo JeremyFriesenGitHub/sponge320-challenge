@@ -84,7 +84,7 @@ At the close the seed is published too, so anyone can rebuild every key, salt an
 
 | When | What |
 | --- | --- |
-| When this repository goes public | The challenge opens with 17 open targets; K3 is already solved |
+| 27 December 2026 | The challenge opened with 17 open targets; K3 was already solved |
 | 31 March 2027 | First round-up of claims and paper attacks |
 | 31 December 2027 | The challenge closes; the seed and every remaining key and salt are published |
 
